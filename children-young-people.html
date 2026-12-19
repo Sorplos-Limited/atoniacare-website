@@ -93,7 +93,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 a.card{text-decoration:none;display:block;transition:transform .15s,box-shadow .15s}a.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.08)}
 a.card .go{display:inline-block;margin-top:12px;font-weight:700;color:light-dark(var(--blue),#8fb0ff)}
 .alt{background:var(--card)}.dark{background:var(--teal);color:#e9eefb}.dark .mut,.dark .lead{color:#c0cdea}.dark .card{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14)}.dark .card p{color:#d1dbf1}
-.cbg{background:var(--coral);color:#fff}.cbg .btn:not(.alt),.coral .btn:not(.alt):not(.dk){background:var(--teal)}.dark .btn:not(.alt){background:var(--blue)}.cbg .lead{color:#fff4f0}
+.cbg{background:var(--coral);color:#fff}.dark .btn:not(.alt):not(.dk){background:var(--blue)}.cbg .lead{color:#fff4f0}
 .ticks{list-style:none;padding:0;margin:0;display:grid;gap:10px}.ticks li{position:relative;padding-left:30px}
 .ticks li::before{content:"";position:absolute;left:0;top:.35em;width:18px;height:18px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
 .cols2{columns:2 300px;column-gap:36px}.cols2 li{break-inside:avoid;margin-bottom:10px}
@@ -113,11 +113,11 @@ details.q summary::after{content:"+";position:absolute;right:6px;top:10px;font-s
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.plaques{grid-template-columns:1fr;margin-top:12px;padding:0}}
 </style>
 <main id="main" tabindex="-1"><div id="app">
-<section class="hero coral"><div class="wrap"><div><div class="crumb"><a href="index.html">Home</a> / Children and young people</div><h1>Safe homes, steady support and a say in your own future</h1><p class="lead">Ofsted-regulated children's homes and supported accommodation for young people aged 16 to 18, where every young person is listened to, kept safe and supported towards the future they choose.</p><div class="ctas"><a class="btn dk" href="supported-accommodation.html">For young people</a><a class="btn alt" href="professionals.html">For professionals</a></div></div><div class="scene ph"><img src="p-young-people-futures-1200.webp" srcset="p-young-people-futures-640.webp 640w, p-young-people-futures-1200.webp 1200w" sizes="(max-width:820px) 100vw, 50vw" width="1200" height="675" alt="Two young people with backpacks walking to a bus stop with a support worker" fetchpriority="high" decoding="async"></div></div></section>
+<section class="hero"><div class="wrap"><div><div class="crumb"><a href="index.html">Home</a> / Children and young people</div><h1>Safe homes, steady support and a say in your own future</h1><p class="lead">Ofsted-regulated children's homes and supported accommodation for young people aged 16 to 18, where every young person is listened to, kept safe and supported towards the future they choose.</p><div class="ctas"><a class="btn dk" href="supported-accommodation.html">For young people</a><a class="btn dk" href="professionals.html">For professionals</a></div></div><div class="scene ph"><img src="p-young-people-futures-1200.webp" srcset="p-young-people-futures-640.webp 640w, p-young-people-futures-1200.webp 1200w" sizes="(max-width:820px) 100vw, 50vw" width="1200" height="675" alt="Two young people with backpacks walking to a bus stop with a support worker" fetchpriority="high" decoding="async"></div></div></section>
 <section class="band"><div class="wrap g2">
 <a class="card" href="childrens-homes.html"><h3>Children's homes</h3><p>Small, homely settings with a stable team around each child, regulated under the Children's Homes (England) Regulations 2015.</p><span class="go" aria-hidden="true">About our children's homes</span></a>
 <a class="card" href="supported-accommodation.html"><h3>Supported accommodation 16⁠–⁠18</h3><p>Shared accommodation with key-worker support, helping young people build the skills for independent adult life, regulated under the Supported Accommodation (England) Regulations 2023.</p><span class="go" aria-hidden="true">About supported accommodation</span></a></div></section>
-<section class="band cbg"><div class="wrap head"><div><h2>Looking for a placement?</h2><p class="lead">Send a referral and our placements team will respond the same working day.</p></div><div class="ctas"><a class="btn" href="referral.html">Make a referral</a><a class="btn alt" href="contact.html">Call 07551 981168</a></div></div></section></div></main>
+<section class="band dark"><div class="wrap head"><div><h2>Looking for a placement?</h2><p class="lead">Send a referral and our placements team will respond the same working day.</p></div><div class="ctas"><a class="btn" href="referral.html">Make a referral</a><a class="btn alt" href="contact.html">Call 07551 981168</a></div></div></section></div></main>
 
 <style>
 .ft{background:#15284a;color:#d9e2f3;font-size:15.5px}.ft .wrap{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px;padding-block:56px 30px}
@@ -183,6 +183,20 @@ input[type=checkbox],input[type=radio]{width:22px!important;height:22px;min-heig
 @media(max-width:520px){.ft .wrap{grid-template-columns:1fr 1fr;gap:26px 18px}.ft .wrap>div:first-child{grid-column:1/-1}.ft ul{gap:2px}.ft ul a{display:inline-block;padding:7px 0}}
 @media(max-height:500px) and (orientation:landscape){.hd{position:static}.mbar{display:none!important}body{padding-bottom:0}#menu{position:absolute;bottom:auto;max-height:80vh}}
 @media print{.util,#menu,.burger,.mbar,.ft .wrap:not(.bw),.scene,.gpic,.ctas{display:none!important}.hd{position:static}body{padding:0}.band,.hero .wrap{padding-block:14px}.dark,.cbg,.hero{background:none!important;color:#000!important}}
+
+/* Colour roles (Dec 2026 review): bright blue = action, navy = information */
+.btn.alt{color:light-dark(var(--blue),#9cbcff);box-shadow:inset 0 0 0 2px currentColor;background:transparent}
+.dark .btn.alt,.nv .btn.alt{color:#fff}
+.btn.dk{background:var(--teal);color:#fff}.dark .btn.dk{background:#fff;color:var(--teal)}
+.btn:not(.alt):not(.dk):hover{background:#2552c4}.btn.dk:hover{filter:brightness(1.15)}
+.chips a,.chips span{background:var(--teal);color:#fff;border-color:var(--teal)}.chips a:hover{background:#2a4a85}
+.nv .chips a{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28)}.nv .chips a:hover{background:rgba(255,255,255,.22)}
+.dark .chips span,.dark .chips a{background:#fff!important;color:var(--teal)!important;border-color:#fff!important}
+.card.nv,.nvc .card,a.card{background:var(--teal);border-color:var(--teal);color:#fff}
+.card.nv h3,.nvc .card h3,a.card h3{color:#fff}.card.nv p,.nvc .card p,a.card p{color:#d1dbf1}
+a.card .go{color:#9cc0ff}a.card:hover{background:#24407a;box-shadow:0 12px 28px rgba(19,32,58,.25)}
+.reg{background:rgba(255,255,255,.18);border-color:var(--teal)}.reg div{background:var(--teal)!important;color:#fff}.reg small{color:#b9c8e8}
+.mbar a{box-shadow:inset 0 0 0 2px var(--blue);color:light-dark(var(--blue),#9cbcff)}
 </style>
 <script id="site-js">
 /* Site behaviour shared by the preview and the hosted pages. Form messages are emailed to FORM_TO. */
@@ -214,7 +228,7 @@ function send(f,subject,okId,failId){
  const mail='mailto:'+FORM_TO+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
  fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.assign({},d,{_subject:subject,_template:'table',_captcha:'false'}))})
  .then(r=>r.json()).then(j=>{if(String(j.success)!=='true')throw 0;ok.classList.add('show');f.reset()})
- .catch(()=>{fail.innerHTML='<h3>We could not send this automatically</h3><p>Please email it to <b>'+esc(FORM_TO)+'</b> or call 07551 981168.</p><p><a class="btn dk" href="'+esc(mail)+'">Open it in your email app</a></p>';fail.classList.add('show')})
+ .catch(()=>{fail.innerHTML='<h3>We could not send this automatically</h3><p>Please email it to <b>'+esc(FORM_TO)+'</b> or call 07551 981168.</p><p><a class="btn" href="'+esc(mail)+'">Open it in your email app</a></p>';fail.classList.add('show')})
  .finally(()=>{btn.disabled=false;btn.textContent=label;(ok.classList.contains('show')?ok:fail).scrollIntoView({block:'nearest'})})}
 document.addEventListener('submit',e=>{e.preventDefault();const f=e.target;
  if(f.id==='refForm'){const need=['rn','re','rp'].filter(i=>!q('#'+i).value.trim()),err=q('#rerr');
